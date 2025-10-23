@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rozu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+        #message {
+            display: none;
+            font-size: 24px;
+            color: red;
+        }
+        #link {
+            font-size: 20px;
+            cursor: pointer;
+            color: blue;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div id="link" onclick="revealMessage()">rozu</div>
+    <div id="message">ik u hate me but i love you my sanu maya rozuu babuuuu</div>
+
+    <script>
+        function revealMessage() {
+            document.getElementById('link').style.display = 'none';
+            document.getElementById('message').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
